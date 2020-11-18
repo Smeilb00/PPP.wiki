@@ -6,11 +6,9 @@
 <section class="excerpt" markdown="1">
 <p align="justify">
 
-Librería proporcionada por <b>Proconsi</b>. <i>Open Source</i>, incluye múltiples
-algoritmos diferentes para el tratamiento de imágenes; el módulo
-principal se llama <i>imgproc</i> que incluye métodos tanto lineales como no
-lineales para el procesamiento de
-imágenes.  
+Librería proporcionada por <b>Proconsi</b>. <i>Open Source</i>, incluye múltiples algoritmos diferentes para el 
+tratamiento de imágenes; el módulo principal se llama <i>imgproc</i> que incluye métodos tanto lineales como no
+lineales para el procesamiento de imágenes.  
   
 <b>OpenCV</b> utiliza el algoritmo de <i>Viola & Jones</i> para la detección de objetos (caras en este caso), que,
 por lo que he podido encontrar en internet es el más recomendado a la hora de realizar proyectos de este
